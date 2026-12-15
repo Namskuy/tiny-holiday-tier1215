@@ -1,8 +1,9 @@
 # Name a Tiny Holiday for Today
 
-[![competition](https://make.fun/api/competitions/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/badge)](https://make.fun/c/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
-[![entries](https://make.fun/api/competitions/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/badge?type=entries)](https://make.fun/c/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
-[![prize](https://make.fun/api/competitions/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/badge?type=prize)](https://make.fun/c/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+[![make.fun · u-jefflie-name-a-tiny-holiday-for-today-78da6df6](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+[![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/Namskuy/tiny-holiday-tier1215/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+[![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/Namskuy/tiny-holiday-tier1215/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+
 
 Bounty: https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6 ·
 Competition: https://make.fun/c/u-jefflie-name-a-tiny-holiday-for-today-78da6df6
